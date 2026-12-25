@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B2B52">
+  <meta name="description" content="Clear accounting, thoughtful tax guidance, and practical business advice from Wardag Accounting Co.">
+  <title>Wardag Accounting Co. | Clear numbers. Confident decisions.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="custom-cursor" aria-hidden="true"><span></span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Wardag Accounting Co. home">
+      <img src="assets/logo-full.png" alt="Wardag Accounting Co.">
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#contact">Contact Us</a>
+      <div class="country-picker">
+        <button class="country-button" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="country-menu"><span class="country-code">PK</span><span class="country-name">Pakistan</span><span class="country-chevron" aria-hidden="true">⌄</span></button>
+        <div class="country-menu" id="country-menu" role="menu" hidden>
+          <button type="button" role="menuitem" data-country="PK" data-locale="en-PK" data-currency="PKR">Pakistan <span>PKR</span></button>
+          <button type="button" role="menuitem" data-country="US" data-locale="en-US" data-currency="USD">United States <span>USD</span></button>
+          <button type="button" role="menuitem" data-country="GB" data-locale="en-GB" data-currency="GBP">United Kingdom <span>GBP</span></button>
+          <button type="button" role="menuitem" data-country="AE" data-locale="en-AE" data-currency="AED">United Arab Emirates <span>AED</span></button>
+          <button type="button" role="menuitem" data-country="IN" data-locale="en-IN" data-currency="INR">India <span>INR</span></button>
+          <button type="button" role="menuitem" data-country="SA" data-locale="en-SA" data-currency="SAR">Saudi Arabia <span>SAR</span></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero panel" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">WARDAG ACCOUNTING CO. <i></i> ACCOUNTING · TAX · ADVISORY</p>
+        <h1 id="hero-title">Make your<br>next move<br><em>count.</em></h1>
+        <p class="hero-intro">Accounting, tax, and financial guidance<br class="desktop-only"> for ambitious businesses.</p>
+        <a class="button button-light" href="#contact">Start a conversation <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="finance-visual">
+          <div class="visual-head"><span>W / FINANCIAL OVERVIEW</span><span>FY 2025</span></div>
+          <div class="visual-balance"><span>NET POSITION</span><strong data-money="206600">PKR 206,600</strong><small>Year to date <i>↗ 12.8%</i></small></div>
+          <div class="visual-chart">
+            <div class="chart-title"><span>Cash flow</span><span>Last 12 months</span></div>
+            <svg viewBox="0 0 600 190" preserveAspectRatio="none" role="presentation">
+              <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#79d39b" stop-opacity=".28"/><stop offset="1" stop-color="#79d39b" stop-opacity="0"/></linearGradient></defs>
+              <path class="chart-area" d="M0 160 C38 151 48 140 83 148 S131 126 165 137 S215 106 247 119 S293 102 327 111 S375 78 408 92 S460 60 492 75 S546 35 600 28 L600 190 L0 190Z"/>
+              <path class="chart-line" d="M0 160 C38 151 48 140 83 148 S131 126 165 137 S215 106 247 119 S293 102 327 111 S375 78 408 92 S460 60 492 75 S546 35 600 28"/>
+              <circle cx="600" cy="28" r="5"/>
+            </svg>
+            <div class="chart-months"><span>JAN</span><span>MAR</span><span>MAY</span><span>JUL</span><span>SEP</span><span>DEC</span></div>
+          </div>
+          <div class="visual-metrics"><div><span>REVENUE</span><b data-money="425000">PKR 425,000</b></div><div><span>OPERATING COSTS</span><b data-money="218400">PKR 218,400</b></div><div><span>PROFIT MARGIN</span><b>48.6%</b></div></div>
+          <div class="visual-foot"><span class="status-dot"></span> Clear insight. Better decisions.<span class="foot-mark">W / A</span></div>
+        </div>
+      </div>
+      <div class="hero-index" aria-hidden="true"><span class="active"></span><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="about panel" id="about" aria-labelledby="about-title">
+      <div class="section-label reveal"><span>01</span><p>ABOUT US</p></div>
+      <div class="about-content reveal">
+        <p class="eyebrow dark">A CLEARER VIEW OF YOUR FINANCES</p>
+        <h2 id="about-title">A trusted accounting partner<br>for growing businesses.</h2>
+        <p class="body-copy">Wardag Accounting Co. helps individuals and growing businesses understand their numbers and make informed decisions. We bring together dependable accounting, thoughtful tax planning, and practical advice shaped around each client’s goals.</p>
+        <p class="body-copy">From keeping day-to-day finances organized to planning for what comes next, we make the complex feel clear. Our approach is personal, responsive, and focused on building lasting confidence in your finances.</p>
+        <p class="signature">Clear numbers. Confident decisions.</p>
+      </div>
+      <figure class="ceo-photo reveal"><div class="photo-placeholder"><span>CEO PHOTO</span><small>Replace with the CEO’s portrait</small></div><figcaption>Founder</figcaption></figure>
+      <div class="about-mark" aria-hidden="true">H</div>
+    </section>
+
+    <section class="mission panel" id="mission" aria-labelledby="mission-title">
+      <div class="mission-mark" aria-hidden="true">“</div>
+      <div class="mission-inner reveal"><p class="eyebrow">OUR PURPOSE</p><h2 id="mission-title">Our Mission</h2><p class="mission-statement">To make your finances clear, so you can move forward with confidence.</p><span class="mission-rule"></span><p class="mission-tagline">Clear numbers. Confident decisions.</p></div>
+      <div class="mission-index">02 <i></i> OUR MISSION</div>
+    </section>
+
+    <section class="services panel" id="services" aria-labelledby="services-title">
+      <div class="section-label reveal"><span>03</span><p>OUR SERVICES</p></div>
+      <div class="services-content">
+        <p class="eyebrow dark reveal">PRACTICAL SUPPORT. PERSONAL ATTENTION.</p>
+        <h2 id="services-title" class="reveal">The right numbers<br>for what comes next.</h2>
+        <div class="service-list">
+          <article class="service-row reveal"><span class="service-number">01</span><h3>Accounting</h3><p>Accurate records and a clear view of your business performance.</p><span class="service-arrow" aria-hidden="true">↗</span></article>
+          <article class="service-row reveal"><span class="service-number">02</span><h3>Tax</h3><p>Thoughtful, compliant tax guidance that supports your plans.</p><span class="service-arrow" aria-hidden="true">↗</span></article>
+          <article class="service-row reveal"><span class="service-number">03</span><h3>Advisory</h3><p>Practical financial insight for confident business decisions.</p><span class="service-arrow" aria-hidden="true">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact panel" id="contact" aria-labelledby="contact-title">
+      <div class="contact-top reveal"><p class="eyebrow">04 <i></i> CONTACT US</p><p>GOOD ACCOUNTING MAKES ROOM<br>FOR BETTER DECISIONS.</p></div>
+      <div class="contact-main reveal">
+        <h2 id="contact-title">Let’s talk about<br>what’s next for you.</h2>
+        <div class="contact-details"><p>A quiet conversation can bring clarity.<br>Tell us what you’re working toward.</p><a href="tel:+923431031201">+92 343 1031201 <span>↗</span></a><a href="mailto:hello@wardagaccounting.com">hello@wardagaccounting.com <span>↗</span></a><a class="button button-light" href="mailto:hello@wardagaccounting.com?subject=Book%20a%20call">Book a Call <span aria-hidden="true">→</span></a></div>
+      </div>
+      <footer class="site-footer"><img src="assets/logo-full.png" alt="Wardag Accounting Co."><span>Accounting. Tax. Advisory.</span><small>© <span id="year"></span> Wardag Accounting Co.</small></footer>
+    </section>
+  </main>
+</body>
+</html>
